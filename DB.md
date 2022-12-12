@@ -12,5 +12,4 @@
  → DB 만들기 (깃허브)
 </p>
 # mysql
-
 # oracle
